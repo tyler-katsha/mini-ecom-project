@@ -21,17 +21,25 @@ Current Scope & Future Improvements
 
 This project currently focuses on product management and core full-stack integration.
 
-Planned Enhancements:
+Planned Enhancements
 
-Shopping cart system (add/remove items, quantity management)
-User authentication and authorization
-Checkout flow simulation
-UI/UX improvements for a more complete e-commerce experience
-Order management system
+Implement a shopping cart system with item management and dynamic quantity updates
+Add user authentication and authorization for secure access control
+Develop a checkout flow simulation to mimic real-world transactions
+Improve UI/UX for a more polished and user-friendly e-commerce experience
+Build an order management system to handle user purchases and history
 
-These features will be added progressively with a focus on clean architecture and scalability.
+These features will be introduced progressively, with a strong focus on clean architecture, maintainability, and scalability.
+
+Planned Technologies
+
+Docker - Containerization for consistent development and deployment environments
+Microservices Architecture - Separation of concerns across independent services (e.g., user, product, order, cart)
+Spring Security - Secure authentication and authorization
+JWT (JSON Web Tokens) - Stateless authentication for scalable and secure APIs
 
 Setup & Running Locally
+
 Clone Repository
 git clone https://github.com/your-username/mini-ecom-project.git
 
